@@ -12,6 +12,7 @@
 
 ## Features
 
+- Pick a size, a number of cups and the time you drank, and see the effect on tonight before saving
 - 24-hour decay curve with a personal half-life estimate
 - "Should I drink this?" check and a what-if simulator for bedtime levels
 - History with an intake heatmap, streaks and a daily limit
@@ -22,10 +23,10 @@
 
 ## Screenshots
 
-| Home | History | Coach |
+| Home | Add a drink | History |
 | --- | --- | --- |
 | ![](assets/previews/preview-1.png) | ![](assets/previews/preview-2.png) | ![](assets/previews/preview-3.png) |
-| **Settings** | **Should I drink this?** | **Simulator** |
+| **Coach** | **Dark mode** | **Settings** |
 | ![](assets/previews/preview-4.png) | ![](assets/previews/preview-5.png) | ![](assets/previews/preview-6.png) |
 
 ## Stack
